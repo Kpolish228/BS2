@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium barbershop marketplace landing page with booking, portfolio, and reviews.">
+  <title>Atelier Barber | Premium Grooming</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Atelier Barber home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg class="brand-logo-icon" viewBox="0 0 64 64" role="img" aria-label="Barber logo">
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#c98743"></stop>
+                <stop offset="1" stop-color="#8a531b"></stop>
+              </linearGradient>
+            </defs>
+            <circle cx="32" cy="32" r="30" fill="url(#logoGrad)"></circle>
+            <path d="M19 18L31 30M31 30L23 38M31 30L27 42" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+            <path d="M45 18L33 30M33 30L41 38M33 30L37 42" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+            <circle cx="18" cy="17" r="4" fill="#fff"></circle>
+            <circle cx="46" cy="17" r="4" fill="#fff"></circle>
+            <path d="M24 46H40" stroke="#fff" stroke-width="3" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-kicker">EST. 2012</span>
+          <span class="brand-main">
+            <span class="brand-main-top">ATELIER</span>
+            <span class="brand-main-bottom">BARBER</span>
+          </span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="primaryNav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#services" data-i18n="navServices">Services</a></li>
+          <li><a href="#barbers" data-i18n="navBarbers">Barbers</a></li>
+          <li><a href="#portfolio" data-i18n="navPortfolio">Portfolio</a></li>
+          <li><a href="#reviews" data-i18n="navReviews">Reviews</a></li>
+          <li><a href="#booking" data-i18n="navBooking">Booking</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+          <li class="nav-controls">
+            <div class="header-tools" aria-label="Language and theme controls in menu">
+              <div class="lang-switch" role="group" aria-label="Language selector">
+                <button class="lang-chip" type="button" data-lang="en" aria-pressed="true">EN</button>
+                <button class="lang-chip" type="button" data-lang="ru" aria-pressed="false">RU</button>
+                <button class="lang-chip" type="button" data-lang="hu" aria-pressed="false">HU</button>
+              </div>
+
+              <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle light and dark theme">
+                <span class="theme-toggle__dot" aria-hidden="true"></span>
+                <span class="theme-toggle__label" data-i18n="themeLabel">Theme</span>
+              </button>
+            </div>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-tools" aria-label="Language and theme controls">
+        <div id="langSwitch" class="lang-switch" role="group" aria-label="Language selector">
+          <button class="lang-chip" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-chip" type="button" data-lang="ru" aria-pressed="false">RU</button>
+          <button class="lang-chip" type="button" data-lang="hu" aria-pressed="false">HU</button>
+        </div>
+
+        <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle light and dark theme">
+          <span class="theme-toggle__dot" aria-hidden="true"></span>
+          <span class="theme-toggle__label" data-i18n="themeLabel">Theme</span>
+        </button>
+      </div>
+
+      <div class="controls-dropdown" id="controlsDropdown" aria-label="Collapsed language and theme controls">
+        <button
+          class="controls-dropdown-toggle"
+          id="controlsToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="controlsMenu"
+          aria-label="Open language and theme menu"
+        >
+          <span data-i18n="controlsLabel">Controls</span>
+        </button>
+
+        <div class="controls-dropdown-menu" id="controlsMenu" role="menu">
+          <div class="header-tools" aria-label="Language and theme controls in dropdown">
+            <div class="lang-switch" role="group" aria-label="Language selector">
+              <button class="lang-chip" type="button" data-lang="en" aria-pressed="true">EN</button>
+              <button class="lang-chip" type="button" data-lang="ru" aria-pressed="false">RU</button>
+              <button class="lang-chip" type="button" data-lang="hu" aria-pressed="false">HU</button>
+            </div>
+
+            <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle light and dark theme">
+              <span class="theme-toggle__dot" aria-hidden="true"></span>
+              <span class="theme-toggle__label" data-i18n="themeLabel">Theme</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="hero" aria-labelledby="heroTitle">
+      <div class="hero-parallax" role="presentation" aria-hidden="true"></div>
+      <div class="hero-overlay" role="presentation" aria-hidden="true"></div>
+      <div class="shell hero-content reveal">
+        <p class="eyebrow" data-i18n="heroEyebrow">Market-Leading Grooming House</p>
+        <h1 id="heroTitle" data-i18n="heroTitle">Precision Haircraft For The Modern Gentleman</h1>
+        <p class="hero-copy" data-i18n="heroText">Editorial-grade cuts, ritual shaves, and signature styling delivered by award-winning barbers.</p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-primary" data-i18n="heroCtaPrimary">Book Appointment</a>
+          <a href="#portfolio" class="btn btn-ghost" data-i18n="heroCtaSecondary">View Portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="servicesTitle">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="servicesEyebrow">Price List</p>
+          <h2 id="servicesTitle" data-i18n="servicesTitle">Services</h2>
+        </div>
+        <div class="pricing-grid" id="pricingTrigger">
+          <article class="service-card reveal">
+            <h3 data-i18n="service1Title">Classic Cut</h3>
+            <p data-i18n="service1Text">Tailored scissor and clipper blend with precision finishing.</p>
+            <strong>$35</strong>
+          </article>
+          <article class="service-card reveal">
+            <h3 data-i18n="service2Title">Ritual Shave</h3>
+            <p data-i18n="service2Text">Hot towel prep, straight razor shave, and skin-soothing treatment.</p>
+            <strong>$30</strong>
+          </article>
+          <article class="service-card reveal">
+            <h3 data-i18n="service3Title">Beard Sculpture</h3>
+            <p data-i18n="service3Text">Contouring, shaping, and nourishing oil finish.</p>
+            <strong>$25</strong>
+          </article>
+          <article class="service-card reveal">
+            <h3 data-i18n="service4Title">Executive Package</h3>
+            <p data-i18n="service4Text">Cut, beard refinement, wash, and premium styling consult.</p>
+            <strong>$65</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section barbers" id="barbers" aria-labelledby="barbersTitle">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="barbersEyebrow">Our Team</p>
+          <h2 id="barbersTitle" data-i18n="barbersTitle">Master Barbers</h2>
+        </div>
+        <div class="barbers-grid">
+          <article class="barber-card reveal">
+            <img src="https://images.pexels.com/photos/1805600/pexels-photo-1805600.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Ethan Brooks, senior barber">
+            <div>
+              <h3>Ethan Brooks</h3>
+              <p data-i18n="barber1">Fade specialist and beard architecture expert.</p>
+            </div>
+          </article>
+          <article class="barber-card reveal">
+            <img src="https://images.pexels.com/photos/3998429/pexels-photo-3998429.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Noah Bennett, barber and stylist">
+            <div>
+              <h3>Noah Bennett</h3>
+              <p data-i18n="barber2">Editorial styling and classic gentleman cuts.</p>
+            </div>
+          </article>
+          <article class="barber-card reveal">
+            <img src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Liam Carter, texture specialist">
+            <div>
+              <h3>Liam Carter</h3>
+              <p data-i18n="barber3">Texture work, razor detailing, and scalp care.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section portfolio" id="portfolio" aria-labelledby="portfolioTitle">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="portfolioEyebrow">Recent Work</p>
+          <h2 id="portfolioTitle" data-i18n="portfolioTitle">Portfolio</h2>
+        </div>
+        <div class="gallery">
+          <button class="portfolio-item reveal" type="button" data-full="https://images.pexels.com/photos/1570806/pexels-photo-1570806.jpeg?auto=compress&cs=tinysrgb&w=1600" data-caption="Skin Fade + Textured Top">
+            <img src="https://images.pexels.com/photos/1570806/pexels-photo-1570806.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Fresh skin fade haircut work">
+          </button>
+          <button class="portfolio-item reveal" type="button" data-full="https://images.pexels.com/photos/1319460/pexels-photo-1319460.jpeg?auto=compress&cs=tinysrgb&w=1600" data-caption="Classic Pompadour">
+            <img src="https://images.pexels.com/photos/1319460/pexels-photo-1319460.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Classic pompadour haircut result">
+          </button>
+          <button class="portfolio-item reveal" type="button" data-full="https://images.pexels.com/photos/769739/pexels-photo-769739.jpeg?auto=compress&cs=tinysrgb&w=1600" data-caption="Beard Sculpt + Hot Towel">
+            <img src="https://images.pexels.com/photos/769739/pexels-photo-769739.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Beard sculpting result with clean contour">
+          </button>
+          <button class="portfolio-item reveal" type="button" data-full="https://images.pexels.com/photos/1704488/pexels-photo-1704488.jpeg?auto=compress&cs=tinysrgb&w=1600" data-caption="Sharp Side Part">
+            <img src="https://images.pexels.com/photos/1704488/pexels-photo-1704488.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Sharp side part haircut result">
+          </button>
+          <button class="portfolio-item reveal" type="button" data-full="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=1600" data-caption="Long Texture Control">
+            <img src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Long textured hairstyle result">
+          </button>
+          <button class="portfolio-item reveal" type="button" data-full="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=1600" data-caption="Royal Razor Finish">
+            <img src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Straight razor finish result">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="reviewsEyebrow">Client Voice</p>
+          <h2 id="reviewsTitle" data-i18n="reviewsTitle">Reviews</h2>
+        </div>
+        <p class="reviews-status" id="reviewsStatus" aria-live="polite" data-i18n="reviewsLoading">Loading reviews...</p>
+        <div class="reviews-grid" id="reviewsList"></div>
+      </div>
+    </section>
+
+    <section class="section booking" id="booking" aria-labelledby="bookingTitle">
+      <div class="shell booking-shell reveal">
+        <div class="booking-intro">
+          <p class="eyebrow" data-i18n="bookingEyebrow">Reservation</p>
+          <h2 id="bookingTitle" data-i18n="bookingTitle">Book Your Session</h2>
+          <p data-i18n="bookingText">Reserve a chair in less than one minute. Choose quick booking for a callback confirmation.</p>
+        </div>
+
+        <form id="bookingForm" class="booking-form" name="booking" method="post" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="booking">
+          <p class="visually-hidden">
+            <label for="bot-field">Do not fill this if you are human</label>
+            <input id="bot-field" name="bot-field" type="text" tabindex="-1" autocomplete="off">
+          </p>
+          <div class="form-row">
+            <label for="name" data-i18n="labelName">Name *</label>
+            <input id="name" name="name" type="text" autocomplete="name" required data-i18n-placeholder="phName" placeholder="Your name">
+          </div>
+
+          <div class="form-row">
+            <label for="phone" data-i18n="labelPhone">Phone *</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required inputmode="tel" data-i18n-placeholder="phPhone" placeholder="+1 (555) 123-45-67">
+          </div>
+
+          <div class="form-row quick-row">
+            <input id="quickMode" name="quickMode" type="checkbox" value="1">
+            <label for="quickMode" data-i18n="labelQuick">Quick booking (disable detailed fields)</label>
+          </div>
+
+          <fieldset id="detailedFields" class="detailed-fields">
+            <legend data-i18n="detailsLegend">Detailed Preferences</legend>
+
+            <div class="form-row">
+              <label for="service" data-i18n="labelService">Service</label>
+              <select id="service" name="service">
+                <option value="" data-i18n="optionService">Select service</option>
+                <option value="classic" data-i18n="service1Title">Classic Cut</option>
+                <option value="shave" data-i18n="service2Title">Ritual Shave</option>
+                <option value="beard" data-i18n="service3Title">Beard Sculpture</option>
+                <option value="executive" data-i18n="service4Title">Executive Package</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="barber" data-i18n="labelBarber">Barber</label>
+              <select id="barber" name="barber">
+                <option value="" data-i18n="optionBarber">No preference</option>
+                <option value="leon">Leon Varga</option>
+                <option value="mateo">Mateo Iliev</option>
+                <option value="aron">Aron Kovacs</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="notes" data-i18n="labelNotes">Notes</label>
+              <textarea id="notes" name="notes" rows="3" data-i18n-placeholder="phNotes" placeholder="Style preferences, allergies, requests"></textarea>
+            </div>
+          </fieldset>
+
+          <div class="form-row consent-row">
+            <input id="consent" name="consent" type="checkbox" required>
+            <label for="consent" data-i18n="labelConsent">I consent to personal data processing *</label>
+          </div>
+
+          <button class="btn btn-primary submit-btn" id="bookingSubmitBtn" type="submit" data-i18n="bookingSubmit" disabled>Send Booking Request</button>
+          <p id="bookingMessage" class="booking-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contactTitle">
+      <div class="shell contact-shell">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="contactEyebrow">Visit Us</p>
+          <h2 id="contactTitle" data-i18n="contactTitle">Contact</h2>
+        </div>
+        <div class="contact-grid">
+          <article class="contact-card reveal">
+            <h3 data-i18n="contactAddressTitle">Address</h3>
+            <p data-i18n="contactAddress">14 Regent Arcade, Budapest</p>
+          </article>
+          <article class="contact-card reveal">
+            <h3 data-i18n="contactPhoneTitle">Phone</h3>
+            <p><a href="tel:+3615557788">+36 1 555 7788</a></p>
+          </article>
+          <article class="contact-card reveal">
+            <h3 data-i18n="contactHoursTitle">Working Hours</h3>
+            <p data-i18n="contactHours">Mon-Sat 10:00-21:00</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <p><span>Atelier Barber</span> <span aria-hidden="true">|</span> <span data-i18n="footerRights">All rights reserved.</span></p>
+        <p><span id="year"></span></p>
+      </div>
+      <div class="footer-social" aria-label="Social media links">
+        <a class="footer-social-btn" href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="Open TikTok">
+          <span class="footer-icon" aria-hidden="true">TT</span>
+          <span>TikTok</span>
+        </a>
+        <a class="footer-social-btn" href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram">
+          <span class="footer-icon" aria-hidden="true">IG</span>
+          <span>Instagram</span>
+        </a>
+        <a class="footer-social-btn" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Open YouTube">
+          <span class="footer-icon" aria-hidden="true">YT</span>
+          <span>YouTube</span>
+        </a>
+        <a class="footer-social-btn" href="https://telegram.org" target="_blank" rel="noopener noreferrer" aria-label="Open Telegram">
+          <span class="footer-icon" aria-hidden="true">TG</span>
+          <span>Telegram</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close image preview">Close</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImage" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
